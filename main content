@@ -1,0 +1,14 @@
+COMPREHENSIVE MENTAL HEALTH SCREENING QUESTIONNAIRE
+Instructions: Rate the extent to which you have experienced the following problems over the past 2 weeks (0: Never -> 4: Nearly every day).
+No.	Symptoms over the past 2 weeks	Assessment Domain
+1	Feeling sad, empty, or losing interest/pleasure in almost all activities?	Depression
+2	Feeling stressed, anxious, panicked, or having a sense that something terrible is about to happen?	Anxiety
+3	Sleeping significantly less than usual or experiencing difficulty sleeping.	Sleep Disorders
+4	Hearing or seeing things that others do not (while fully awake; not just before, during, or immediately after sleep).	Hallucinations
+5	Believing that friends, colleagues, or people around you intend to harm you or are speaking ill of you.	Paranoia (Paranoid)
+6	Feeling the urge to do more, acting more recklessly, or spending money more uncontrollably than usual.	Mania
+7	Getting easily irritated, annoyed, or having uncontrollable outbursts of anger towards people around you?	Anger
+8	Drinking more alcohol than usual, or self-medicating with drugs/stimulants to cope with your emotions?	Substance Use
+9	Having recurring, unwanted obsessive thoughts or images in your mind, or feeling compelled to perform certain behaviors repeatedly (e.g., washing hands, checking things...)?	Obsessive-Compulsive Disorder (OCD)
+10	Having thoughts that you would be better off dead, or having intentions to hurt or harm yourself?	Suicidal / Self-Harm Ideation
+
